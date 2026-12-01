@@ -1,0 +1,70 @@
+{
+  "main": [
+    {
+      "audioFrames": 841,
+      "frames": 853
+    },
+    {
+      "audioFrames": 818,
+      "frames": 830
+    },
+    {
+      "audioFrames": 896,
+      "frames": 908
+    },
+    {
+      "audioFrames": 896,
+      "frames": 908
+    },
+    {
+      "audioFrames": 890,
+      "frames": 902
+    },
+    {
+      "audioFrames": 769,
+      "frames": 781
+    },
+    {
+      "audioFrames": 852,
+      "frames": 864
+    }
+  ],
+  "kurz": [
+    {
+      "audioFrames": 965,
+      "frames": 977
+    },
+    {
+      "audioFrames": 880,
+      "frames": 892
+    },
+    {
+      "audioFrames": 764,
+      "frames": 776
+    },
+    {
+      "audioFrames": 763,
+      "frames": 775
+    },
+    {
+      "audioFrames": 712,
+      "frames": 724
+    }
+  ],
+  "shorts": [
+    {
+      "qEnd": 234,
+      "reveal": 384,
+      "answerFrom": 384,
+      "answerEnd": 732,
+      "frames": 777
+    },
+    {
+      "qEnd": 213,
+      "reveal": 363,
+      "answerFrom": 363,
+      "answerEnd": 687,
+      "frames": 732
+    }
+  ]
+}

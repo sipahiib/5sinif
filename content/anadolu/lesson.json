@@ -1,0 +1,113 @@
+{
+  "slug": "anadolu",
+  "subject": "SOSYAL BİLGİLER",
+  "title": "Anadolu Uygarlıkları",
+  "main": [
+    {
+      "id": "m1",
+      "speaker": "filiz",
+      "title": "Anadolu ve Tarih Şeridi",
+      "text": "Anadolu, coğrafi konumu sayesinde kıtalararası bir geçiş noktasındadır. Uygun iklimi ve yeryüzü şekilleri nedeniyle tarihin en eski dönemlerinden beri yerleşim yeri olmuştur. Milattan önce üç bin iki yüzde yazının icadının ardından Anadolu'da Hititler, İyonyalılar, Lidyalılar, Urartular ve Frigler kurulmuştur. Bu eserleri Ankara'daki Anadolu Medeniyetleri Müzesi'nde görebiliriz."
+    },
+    {
+      "id": "m2",
+      "speaker": "ibrahim",
+      "title": "Hititler: Yönetim ve Kadeş Antlaşması",
+      "text": "Hititlerin başkenti Çorum il sınırları içindeki Hattuşaş'tır. Kralın yanında ülke sorunlarının görüşüldüğü Pankuş Meclisi ve devlet yönetiminde söz sahibi olan Tavananna adlı kraliçe vardı. Suriye toprakları için Mısırlılarla on altı yıl süren savaşların sonunda milattan önce bin iki yüz seksende Kadeş Antlaşması imzalandı. Bu, tarihte bilinen ilk yazılı antlaşmadır."
+    },
+    {
+      "id": "m3",
+      "speaker": "filiz",
+      "title": "Hititlerde Hukuk, Yazı ve Kültür",
+      "text": "Hititler aile, miras ve evlenme konularını yazılı kanunlarla düzenleyerek medeni hukukun temellerini attı. Tanrılara hesap vermek için başarılarını da başarısızlıklarını da yazdıkları anal adı verilen yıllıklar, tarafsız tarih yazıcılığının başlangıcıdır. Asurlulardan çivi yazısını, Mısır'dan hiyeroglifi öğrenmişler; tarım, hayvancılık ve madencilikle uğraşmışlardır. Hattuşa bugün UNESCO Dünya Kültür Mirası listesindedir."
+    },
+    {
+      "id": "m4",
+      "speaker": "ibrahim",
+      "title": "İyonlar: Bilim, Özgür Düşünce ve Koloniler",
+      "text": "İyonlar, Büyük ve Küçük Menderes nehirleri arasında polis adı verilen şehir devletleri kurdu. Siyasi birlikleri yoktu ancak deniz ticaretiyle Karadeniz, Akdeniz ve Marmara kıyılarında koloniler oluşturdular. Demokratik ortam ve özgür düşünce sayesinde tarihte Heredot, tıbbın kurucusu Hipokrat, Tales, Pisagor, Diyojen, Ksenefon ve şair Homeros yetişti. Fenike Alfabesi'ni de Batı'ya aktardılar."
+    },
+    {
+      "id": "m5",
+      "speaker": "filiz",
+      "title": "Lidyalılar: Kral Yolu ve İlk Para",
+      "text": "Lidyalılar Gediz ve Menderes ırmakları arasında Sard merkezli kuruldu. Efes'ten Persepolis'e uzanan Kral Yolu'nu yaparak doğu ile batı arasındaki ticareti geliştirdiler. Milattan önce yedi yüzde altından parayı icat ederek takas usulünü sona erdirdiler. Tarım ve kuyumculukta ilerlediler; İyonlar gibi saraylar, Frigler gibi tümülüsler yaparak çevre uygarlıklarla etkileşim kurdular."
+    },
+    {
+      "id": "m6",
+      "speaker": "ibrahim",
+      "title": "Ek Bilgi: Urartular",
+      "text": "Urartular Doğu Anadolu'da Van Gölü çevresinde Tuşpa merkezli krallık olarak kuruldu. Taş işçiliğinde ustalaşıp kayalara surlar, kaleler ve günümüzde bile kullanılan Şamran Su Kanalı'nı yaptılar. Ev ve oda biçimindeki kaya mezarlarına günlük eşyalar koymaları ahiret inancına sahip olduklarını gösterir. Altın, gümüş ve tunçtan eşyalar ürettiler."
+    },
+    {
+      "id": "m7",
+      "speaker": "filiz",
+      "title": "Frigler: Tarım, Sanat ve Tümülüsler",
+      "text": "Friglerin başkenti Ankara Polatlı yakınlarındaki Gordion'dur ve krallarına Midas unvanı verilirdi. Tarımı korumak için öküz öldürenin ve saban kıranın cezasını idam sayan sert kanunlar çıkardılar. Tapates denen halı ve kilimleri, geometrik desenli seramikleri, tunç göbekli tasları ve fibula adlı çengelli iğneleriyle ünlendiler. Krallarını ise tümülüs denen tepe görünümlü mezarlara gömdüler."
+    }
+  ],
+  "kurz": [
+    {
+      "id": "k1",
+      "speaker": "filiz",
+      "title": "Hititler: İlk Yazılı Antlaşma ve Anallar",
+      "text": "Kıtalararası köprü Anadolu'nun güçlü uygarlığı Hititler, başkent Çorum Hattuşaş'ta kuruldu. Kralın yanında soylulardan oluşan Pankuş Meclisi ve devlet işlerini yöneten Tavananna kraliçe vardı. Mısırlılarla on altı yıl savaşın ardından milattan önce bin iki yüz seksende tarihin ilk yazılı antlaşması Kadeş'i imzaladılar. Aile ve miras kanunlarıyla medeni hukuku kurdular, tanrılara hesap veren anallarla tarafsız tarih yazıcılığını başlattılar."
+    },
+    {
+      "id": "k2",
+      "speaker": "ibrahim",
+      "title": "İyonlar: Özgür Düşünce ve Bilim",
+      "text": "Batı Anadolu'da Büyük ve Küçük Menderes nehirleri arasındaki İyonlar, polis denen özgür şehir devletleri kurdu. Deniz ticareti sayesinde Karadeniz, Akdeniz ve Marmara kıyılarında koloniler oluşturdular. Demokratik ortam ve ticaret yollarının kesişimi sayesinde tarihte Heredot, tıbbın babası Hipokrat, Tales, Pisagor, Diyojen, Ksenefon ve şair Homeros yetişti; Fenike Alfabesi'ni öğrenip Batı'ya aktardılar."
+    },
+    {
+      "id": "k3",
+      "speaker": "filiz",
+      "title": "Lidyalılar: Kral Yolu ve Paranın İcadı",
+      "text": "Gediz ve Menderes ırmakları arasında Sard merkezli kurulan Lidyalılar, Efes'ten Persepolis'e uzanan Kral Yolu ile doğu batı ticaretini hızlandırdılar. Milattan önce yedi yüzde altından ilk parayı icat ederek takas dönemini sona erdirdiler. Verimli topraklarda tarım yaptılar, kuyumculukta öne çıktılar ve İyonlar gibi saraylar, Frigler gibi tümülüsler inşa ettiler."
+    },
+    {
+      "id": "k4",
+      "speaker": "ibrahim",
+      "title": "Urartular: Taş Ustalığı ve Şamran Kanalı",
+      "text": "Doğu Anadolu'da Van Gölü kıyısındaki Tuşpa merkezli Urartular, krallıkla yönetildi. Kayalara oydukları surlar, Van Kalesi ve günümüzde bile kullanılan Şamran Su Kanalı taş ustalığının zirvesidir. Ev ve oda biçimindeki kaya mezarlarına günlük eşyalar bırakmaları ölümden sonra yaşam yani ahiret inancına sahip olduklarını gösterir; altın, gümüş ve tunç işlediler."
+    },
+    {
+      "id": "k5",
+      "speaker": "filiz",
+      "title": "Frigler: Midas, Tapates ve Fibula",
+      "text": "Ankara Polatlı yakınlarındaki Gordion başkentli Friglerde krallara Midas denirdi. Tarımı korumak için öküz öldürenin ve saban kıranın cezasını idam sayan kanunlar yaptılar. Tapates halı ve kilimleri, geometrik desenli seramikleri, tunç göbekli tasları ve fibula çengelli iğneleriyle tanındılar; soyluları tümülüs adı verilen tepe mezarlara gömdüler."
+    }
+  ],
+  "shorts": [
+    {
+      "id": "s1",
+      "topic": "ANADOLU UYGARLIKLARI",
+      "question": "Tarihte bilinen ilk yazılı antlaşma olan Kadeş Antlaşması'nı Mısırlılarla hangi uygarlık imzalamıştır?",
+      "questionTts": "Tarihte bilinen ilk yazılı antlaşma olan Kadeş Antlaşması'nı Mısırlılarla hangi Anadolu uygarlığı imzalamıştır?",
+      "hint": "BAŞKENTİ HATTUŞAŞ OLAN UYGARLIĞI DÜŞÜN",
+      "options": [
+        "İyonlar",
+        "Hititler",
+        "Lidyalılar",
+        "Frigler"
+      ],
+      "correct": 1,
+      "answer": "Mısırlılarla on altı yıl süren savaşların ardından milattan önce bin iki yüz seksende Kadeş Antlaşması'nı Hititler imzalamıştır. Doğru cevap B şıkkı!"
+    },
+    {
+      "id": "s2",
+      "topic": "ANADOLU UYGARLIKLARI",
+      "question": "M.Ö. 700'de parayı icat ederek takas usulünü sona erdiren uygarlık hangisidir?",
+      "questionTts": "Milattan önce yedi yüzde parayı icat ederek takas usulünü sona erdiren Anadolu uygarlığı hangisidir?",
+      "hint": "KRAL YOLU'NU YAPAN VE SARD MERKEZLİ UYGARLIĞI DÜŞÜN",
+      "options": [
+        "Urartular",
+        "Frigler",
+        "Lidyalılar",
+        "İyonlar"
+      ],
+      "correct": 2,
+      "answer": "Ticari faaliyetleri kolaylaştırmak için milattan önce yedi yüzde altından ilk parayı Lidyalılar icat etmiştir. Doğru cevap C şıkkı!"
+    }
+  ]
+}

@@ -12,6 +12,10 @@ import {Main as GeoNicelikler, mainDuration as geoNiceliklerDuration} from './ge
 import {Kurz as GeoNiceliklerKurz, kurzDuration as geoNiceliklerKurzDuration} from './geo-nicelikler/Kurz';
 import {Short as GeoNiceliklerShort} from './geo-nicelikler/Short';
 import geoNiceliklerTimings from './geo-nicelikler/timings.json';
+import {Main as Anadolu, mainDuration as anadoluDuration} from './anadolu/Main';
+import {Kurz as AnadoluKurz, kurzDuration as anadoluKurzDuration} from './anadolu/Kurz';
+import {Short1 as AnadoluShort1, Short2 as AnadoluShort2} from './anadolu/Short';
+import anadoluTimings from './anadolu/timings.json';
 
 const genericLesson = getLesson('ay');
 
@@ -64,5 +68,9 @@ export const Root = () => (
     <Composition id="GeoNicelikler" component={GeoNicelikler} durationInFrames={geoNiceliklerDuration()} fps={30} width={960} height={540}/>
     <Composition id="GeoNiceliklerKurz" component={GeoNiceliklerKurz} durationInFrames={geoNiceliklerKurzDuration()} fps={30} width={960} height={540}/>
     <Composition id="GeoNiceliklerShorts" component={GeoNiceliklerShort} durationInFrames={geoNiceliklerTimings.shorts[0].frames} fps={30} width={720} height={1280}/>
+    <Composition id="Anadolu" component={Anadolu} durationInFrames={anadoluDuration()} fps={30} width={960} height={540}/>
+    <Composition id="AnadoluKurz" component={AnadoluKurz} durationInFrames={anadoluKurzDuration()} fps={30} width={960} height={540}/>
+    <Composition id="AnadoluShorts1" component={AnadoluShort1} durationInFrames={anadoluTimings.shorts[0].frames} fps={30} width={720} height={1280}/>
+    <Composition id="AnadoluShorts2" component={AnadoluShort2} durationInFrames={anadoluTimings.shorts[1].frames} fps={30} width={720} height={1280}/>
   </>
 );
