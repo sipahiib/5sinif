@@ -1,0 +1,86 @@
+{
+  "slug": "geo-nicelikler",
+  "subject": "MATEMATİK",
+  "title": "Geometrik Nicelikler: Çevre ve Alan",
+  "main": [
+    {
+      "id": "m1",
+      "speaker": "filiz",
+      "title": "Çevre Kavramı Nedir?",
+      "text": "Bir geometrik şeklin çevresi, o şekli çevreleyen tüm kenar uzunluklarının toplamıdır. Örneğin bir çokgenin kenarlarını tek tek topladığımızda çevresini buluruz. Çevre bir uzunluk ölçüsü olduğu için genellikle santimetre, metre ve kilometre gibi uzunluk ölçü birimleriyle ifade edilir."
+    },
+    {
+      "id": "m2",
+      "speaker": "ibrahim",
+      "title": "Günlük Hayatta Çevre: Bahçe ve Spor",
+      "text": "Çevre bilgisi günlük hayatta pek çok alanda işimize yarar. Bahçemizin etrafına çit çekmek istediğimizde ne kadar malzeme gerektiğini bulmak için bahçenin çevresini ölçeriz. Sporda ise bir koşu parkurunun çevresini bilmek, koşucuların katettiği mesafeyi doğru bir şekilde takip etmesini sağlar."
+    },
+    {
+      "id": "m3",
+      "speaker": "filiz",
+      "title": "Paketleme ve Modada Çevre",
+      "text": "Günlük yaşamda paketleme yaparken de çevreden yararlanırız. Bir hediye kutusunu süslemek için gereken kurdele uzunluğunu hesaplamak üzere kutunun çevresini ölçeriz. Moda ve terzilikte ise bir elbisenin bel çevresini ölçmek, kişiye tam uyan doğru bedeni seçmemize yardımcı olur."
+    },
+    {
+      "id": "m4",
+      "speaker": "ibrahim",
+      "title": "Birim Karelerle Dikdörtgenin Alanı",
+      "text": "Şimdi dikdörtgenin alanına geçelim. Dikdörtgenin alanı, ardışık kenarları boyunca yerleştirilen birim kare sayılarının çarpımıyla bulunur. Dikkat etmemiz gereken önemli nokta şudur: Birim kareler arasında hiç boşluk kalmamalı ve kareler üst üste gelmemelidir. Örneğin uzun kenarında beş, kısa kenarında üç birim kare bulunan bir dikdörtgenin alanı beş çarpı üçten on beş birim karedir."
+    },
+    {
+      "id": "m5",
+      "speaker": "filiz",
+      "title": "Dikdörtgenin Alan Formülü",
+      "text": "Kenar uzunlukları verilen bir dikdörtgenin alanı, kısa kenarı ile uzun kenarının çarpımına eşittir. K L M N dikdörtgeninde uzun kenar a, kısa kenar b ise alanı a çarpı b olarak yazarız. Örneğin kenarları altı santimetre ve dört santimetre olan bir dikdörtgenin alanı altı çarpı dörtten yirmi dört santimetrekaredir."
+    },
+    {
+      "id": "m6",
+      "speaker": "ibrahim",
+      "title": "Karenin Alan Formülü ve Özet",
+      "text": "Kare ise bütün kenar uzunlukları birbirine eşit özel bir dikdörtgendir. Bu nedenle E F G H karesinin alanı, bir kenar uzunluğunun kendisiyle çarpımına, yani a çarpı a işlemine eşittir. Kenarı beş santimetre olan bir karenin alanı beş çarpı beşten yirmi beş santimetrekare olur. Kısacası çevre şeklin dış sınırını, alan ise kapladığı iç yüzeyi ölçer."
+    }
+  ],
+  "kurz": [
+    {
+      "id": "k1",
+      "speaker": "filiz",
+      "title": "Sınır mı, Yüzey mi?",
+      "text": "Geometride bir şeklin etrafını dolaşan çizgi ile içini kaplayan yüzey tamamen farklı iki niceliktir. Şekli çevreleyen tüm kenar uzunluklarının toplamı çevreyi verir ve bir uzunluk ölçüsü olduğu için santimetre, metre ya da kilometre gibi birimlerle ifade edilir. İç bölgenin kapladığı büyüklük ise alandır."
+    },
+    {
+      "id": "k2",
+      "speaker": "ibrahim",
+      "title": "Dört Alanda Çevre Hesabı",
+      "text": "Günlük hayatta çevre hesabı dört farklı yerde karşımıza çıkar. Bahçemizin etrafına çit çekerken gereken uzunluğu bulmak, koşu parkurunda sporcuların mesafesini doğru takip etmek, hediye kutusuna yetecek kurdeleyi kesmek ve elbisede doğru bel bedenini seçmek için şekillerin çevresini ölçeriz."
+    },
+    {
+      "id": "k3",
+      "speaker": "filiz",
+      "title": "Birim Kare Izgarası",
+      "text": "Şimdi şeklin içine bakalım. Bir dikdörtgenin alanını bulmak için ardışık kenarları boyunca birim kareler yerleştiririz. Ancak tek bir şart vardır: kareler arasında hiç boşluk kalmamalı ve kareler üst üste gelmemelidir. Uzun kenardaki beş birim kareyi kısa kenardaki üç birim kareyle çarptığımızda toplam alan on beş birim kare olur."
+    },
+    {
+      "id": "k4",
+      "speaker": "ibrahim",
+      "title": "İki Altın Formül",
+      "text": "Kenar uzunlukları verilen dörtgenlerde kareleri tek tek saymadan doğrudan çarpma yaparız. K L M N dikdörtgeninin alanı, uzun kenar a ile kısa kenar b değerlerinin çarpımına, yani a çarpı b işlemine eşittir. Tüm kenarları aynı uzunlukta olan E F G H karesinde ise alan, bir kenar uzunluğunun kendisiyle çarpımıyla, yani a çarpı a ile bulunur."
+    }
+  ],
+  "shorts": [
+    {
+      "id": "s1",
+      "topic": "GEOMETRİK NİCELİKLER",
+      "question": "Uzun kenarı 6 cm, kısa kenarı 4 cm olan dikdörtgenin alanı kaç cm²'dir?",
+      "questionTts": "Uzun kenarı 6 santimetre, kısa kenarı 4 santimetre olan dikdörtgenin alanı kaç santimetrekaredir?",
+      "hint": "ALAN = UZUN KENAR × KISA KENAR",
+      "options": [
+        "10 cm²",
+        "20 cm²",
+        "24 cm²",
+        "28 cm²"
+      ],
+      "correct": 2,
+      "answer": "Dikdörtgenin alanı uzun kenar ile kısa kenarın çarpımıdır. Altı çarpı dört yirmi dört eder; doğru cevap C şıkkı!"
+    }
+  ]
+}

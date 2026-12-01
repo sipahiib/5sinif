@@ -8,6 +8,10 @@ import {Nokta, NoktaConfig} from './nokta/Nokta';
 import {DogruParcasi, DogruParcasiConfig} from './dogruparcasi/DogruParcasi';
 import {Kurz as MezopotamyaKurz, kurzDuration as mezopotamyaKurzDuration, Main as Mezopotamya, mainDuration as mezopotamyaDuration, Short as MezopotamyaShort} from './mezopotamya/Video';
 import mezopotamyaTimings from './mezopotamya/timings.json';
+import {Main as GeoNicelikler, mainDuration as geoNiceliklerDuration} from './geo-nicelikler/Main';
+import {Kurz as GeoNiceliklerKurz, kurzDuration as geoNiceliklerKurzDuration} from './geo-nicelikler/Kurz';
+import {Short as GeoNiceliklerShort} from './geo-nicelikler/Short';
+import geoNiceliklerTimings from './geo-nicelikler/timings.json';
 
 const genericLesson = getLesson('ay');
 
@@ -57,5 +61,8 @@ export const Root = () => (
     <Composition id="Mezopotamya" component={Mezopotamya} durationInFrames={mezopotamyaDuration()} fps={30} width={960} height={540}/>
     <Composition id="MezopotamyaKurz" component={MezopotamyaKurz} durationInFrames={mezopotamyaKurzDuration()} fps={30} width={960} height={540}/>
     <Composition id="MezopotamyaShorts" component={MezopotamyaShort} durationInFrames={mezopotamyaTimings.shorts[0].frames} fps={30} width={1080} height={1920}/>
+    <Composition id="GeoNicelikler" component={GeoNicelikler} durationInFrames={geoNiceliklerDuration()} fps={30} width={960} height={540}/>
+    <Composition id="GeoNiceliklerKurz" component={GeoNiceliklerKurz} durationInFrames={geoNiceliklerKurzDuration()} fps={30} width={960} height={540}/>
+    <Composition id="GeoNiceliklerShorts" component={GeoNiceliklerShort} durationInFrames={geoNiceliklerTimings.shorts[0].frames} fps={30} width={720} height={1280}/>
   </>
 );

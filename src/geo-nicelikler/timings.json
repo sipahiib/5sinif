@@ -1,0 +1,55 @@
+{
+  "main": [
+    {
+      "audioFrames": 638,
+      "frames": 650
+    },
+    {
+      "audioFrames": 637,
+      "frames": 649
+    },
+    {
+      "audioFrames": 594,
+      "frames": 606
+    },
+    {
+      "audioFrames": 829,
+      "frames": 841
+    },
+    {
+      "audioFrames": 728,
+      "frames": 740
+    },
+    {
+      "audioFrames": 798,
+      "frames": 810
+    }
+  ],
+  "kurz": [
+    {
+      "audioFrames": 632,
+      "frames": 644
+    },
+    {
+      "audioFrames": 615,
+      "frames": 627
+    },
+    {
+      "audioFrames": 738,
+      "frames": 750
+    },
+    {
+      "audioFrames": 770,
+      "frames": 782
+    }
+  ],
+  "shorts": [
+    {
+      "qEnd": 227,
+      "reveal": 377,
+      "answerFrom": 377,
+      "answerEnd": 668,
+      "frames": 713
+    }
+  ]
+}
